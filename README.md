@@ -47,7 +47,7 @@
 ---
 
 ## 📚 Currently Learning
-- Advanced Kubernetes  
+- Infrastructure as Code (Terraform)  
 - Cloud Architecture & System Design  
 - Monitoring & Observability  
 
