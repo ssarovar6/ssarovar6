@@ -5,9 +5,9 @@
 ---
 
 ## 🌟 About Me
-- 💼 Project Engineer with **4+ years of experience**, including **2+ years in DevOps**
+- 💼 Project Engineer with **4+ years of experience**, including **3 years in DevOps**
 - 🔧 Skilled in building and managing **CI/CD pipelines**
-- ☁️ Hands-on experience with **AWS & Azure**
+- ☁️ Hands-on experience with **AWS**
 - 📚 Passionate about learning **emerging technologies & best practices**
 - 💡 *Keep Going, Keep Growing*
 
@@ -36,6 +36,7 @@
 
 ## 🏅 Certifications
 - 🎓 Microsoft Azure Fundamentals (AZ-900)
+- 🎓 AWS Certified Cloud Practitioner (CLF-C02) 
 
 ---
 
